@@ -156,15 +156,20 @@ This project is an educational IoT and embedded-systems prototype. Additional se
 The objective of this project is to develop an IoT-based smart door-lock system that combines physical knock-pattern recognition, temporary OTP verification, embedded control, and remote Telegram communication.
 
 **Technologies:** ESP32, Arduino IDE, Embedded C++, IoT, FreeRTOS, Telegram Bot API, Piezoelectric Sensor, Servo Motor.
-
 ## Hardware Components
 
 The following image shows the hardware components used in this project.
+
+![Hardware Components](hardware%20components.jpg)
 
 ## Circuit Diagram
 
 The circuit diagram illustrates the connections between the ESP32 and the different hardware components.
 
+![Circuit Diagram](circuit%20diagram.png)
+
 ## Project Setup
 
 The following image shows the hardware setup of the IoT-based knock authentication system.
+
+![Project Setup](project%20setup.png)
