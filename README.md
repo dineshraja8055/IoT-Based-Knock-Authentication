@@ -157,3 +157,14 @@ The objective of this project is to develop an IoT-based smart door-lock system 
 
 **Technologies:** ESP32, Arduino IDE, Embedded C++, IoT, FreeRTOS, Telegram Bot API, Piezoelectric Sensor, Servo Motor.
 
+## Hardware Components
+
+The following image shows the hardware components used in this project.
+
+## Circuit Diagram
+
+The circuit diagram illustrates the connections between the ESP32 and the different hardware components.
+
+## Project Setup
+
+The following image shows the hardware setup of the IoT-based knock authentication system.
